@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-baseline-buffs)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-baseline-buffs)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-baseline-buffs)
 <!-- links:end -->
 
 An [AzerothCore](https://www.azerothcore.org/) module (WotLK 3.3.5a) that turns three
@@ -36,6 +37,8 @@ level allows. Works for real players and bots alike. No SQL and no client patch 
 ## Installation
 
 Clone into your AzerothCore `modules/` directory and rebuild the worldserver.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-baseline-buffs).
 
 ## License
 
